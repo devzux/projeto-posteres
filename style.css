@@ -1,0 +1,56 @@
+/*CONFIGURAÇÕES GERAIS DO SITE*/
+body {
+  background-color: #12161a; /*Um tom de preto/cinza bem escuro para o fundo*/
+  color: #ffffff;            /*Cor da fonte: Branco para dar leitura no fundo escuro*/
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /*Uma fonte moderna e limpa*/
+  margin: 0;
+  padding: 20px;
+  text-align: center;        /*Centraliza os títulos do site*/
+}
+
+/*Estilo para os títulos principais*/
+h1 {
+  color: #00adb5;            /*Um azul/ciano neon para destacar o título*/
+  margin-bottom: 5px;
+}
+
+p {
+  color: #94a3b8;            /*Um cinza mais claro para os textos secundários*/
+}
+
+/*A SUA GALERIA DE QUADRADINHOS*/
+.galeria-de-posteres {
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr); /*4 colunas de quadradinhos*/
+  gap: 20px; 
+  padding: 20px;
+  max-width: 1000px;         /*Limita a largura máxima para não esticar demais*/
+  margin: 0 auto;            /*Centraliza a galeria inteira na tela*/
+}
+
+.quadradinho-poster img {
+  width: 100%; 
+  height: auto;
+  border-radius: 12px;       /*Bordas arredondadas nos pôsteres*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /*Sombra preta leve atrás de cada pôster*/
+  transition: transform 0.2s; 
+}
+
+/*Efeito de passar o mouse (ou tocar no celular)*/
+.quadradinho-poster img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 173, 181, 0.4); /*Brilho azul ao passar o mouse*/
+}
+
+/*ÁREA DA DESCRIÇÃO (EMBAIXO)*/
+.area-descricao {
+  margin-top: 40px;
+  background-color: #1e252b; /*Caixa um pouco mais clara que o fundo*/
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid #2d3748; /*Uma bordinha sutil*/
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+ <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <tittle>Galeria de Pôsteres de Música</tittle> 
+    </head>
+<body>
+   <h1>Minha Galeria de Pôsteres</h1>
+   <p>Clique nos pôsteres para ver os detalhes</p>
+
+<div class="galeria-de-posteres">
+   <div class="quadradinho-poster"><img src="imagens/rock1.jpg" alt="Scorpions" onclick="mostrarDetalhes('Scorpions', 'Scorpions é uma banda de rock alemã fundada em 1965. Conhecida mundialmente pelos hits Rock You Like a Hurricane e Still Loving You!')"></div>
+   <div class="quadradinho-poster"><img src="imagens/rock2.jpg" alt="Guns N Roses" onclick="mostrarDetalhes('Guns N Roses', 'Formada em Los Angeles em 1985, o Guns N Roses revolucionou o Hard Rock com a voz icônica de Axl Rose e os solos marcantes de Slash.')"></div>
+   <div class="quadradinho-poster"><img src="imagens/indie1.jpg" alt="Declan McKenna" onclick="mostrarDetalhes('Declan McKenna', 'Declan McKenna é um cantor e compositor britânico da cena Indie Pop, muito conhecido pelo seu som alternativo e críticas sociais.')"></div>
+   <div class="quadradinho-poster"><img src="imagens/indie2.jpg" alt="Indie Music" onclick="mostrarDetalhes('Estilo Indie', 'A música indie (de independente) traz uma pegada mais autoral, livre de grandes gravadoras, misturando sintetizadores e muita criatividade!')"></div>
+</div>
+     
+     <div class="area-descricao">
+        <h2 id="titulo-banda">Detalhes da Banda</h2>
+        <p id="texto-banda">A descrição vai aparecer aqui embaixo quando você clicar no pôster.</p>
+    </div>
+    
+    <script src="./script.js"></script>
+
+    <div class="creditos">
+      <p>Desenvolvido com 🎸 por Ana</p>
+    </div>
+
+   </div>
+</body>
+</html>
